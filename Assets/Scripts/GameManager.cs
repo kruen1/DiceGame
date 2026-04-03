@@ -1,5 +1,5 @@
 ﻿
-//Этот файл отвечает за сеанс игры
+// Dice feature update
 
 
 using UnityEngine;
