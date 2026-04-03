@@ -1,4 +1,7 @@
-﻿using UnityEngine;
+﻿
+//Этот файл отвечает за работу магазина
+
+using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine.SceneManagement;
