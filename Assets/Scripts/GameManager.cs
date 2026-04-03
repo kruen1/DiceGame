@@ -41,8 +41,8 @@ public class GameManager : MonoBehaviour
 
     private Sprite[] currentDice;
 
-    private int leftHP = 30;
-    private int rightHP = 30;
+    private int leftHP = 40;
+    private int rightHP = 40;
 
     private bool isLeftTurn = true;
     private bool isRolling = false;
