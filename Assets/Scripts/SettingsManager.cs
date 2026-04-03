@@ -1,3 +1,6 @@
+
+//Этот файл отвечает за нстройки внутри игры
+
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
