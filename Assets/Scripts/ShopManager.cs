@@ -1,4 +1,8 @@
-﻿using UnityEngine;
+﻿
+//Этот файл отвечает за работу магазина
+//А также в этом фале прописана работа с внутриигровой валютой
+
+using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine.SceneManagement;

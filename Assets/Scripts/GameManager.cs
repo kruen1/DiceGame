@@ -1,4 +1,8 @@
-﻿using UnityEngine;
+﻿
+//Этот файл отвечает за сеанс игры
+
+
+using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
 using System.Collections;
